@@ -1,0 +1,82 @@
+ <style>
+            *{
+                margin:0px;
+                padding:0px;
+            }
+            #nav_bar {
+                background-color: rgb(105,75,32);
+
+            }
+            #nav_bar a{
+                color:beige;
+                margin-left:20px;
+                text-decoration: none;
+    
+
+            }
+            #nav_bar a:hover {
+            background-color:aqua;
+        }
+        #slider{
+            height: 150px;
+            width: 100%;
+            background-color: rgb(94, 32, 32);
+        }
+        .container{
+            height: 150px;
+            width: 100%;
+            background-color:bisque;
+            display:flex;
+            gap:50px;
+        }
+        .product{
+            width: 150px;
+            height: 100px;
+            background-color: blue;
+            border: 2px solid rgb(105,75,32);
+           
+
+        }
+        footer{
+            height: 100%;
+            width: 100%;
+            background-color: rgb(145, 207, 207);
+            color:white;
+
+        }
+        #login_form, #reg_form{
+            background-color: rgb(18, 18, 39);
+            text-align: center;
+            font-family:cursive;
+            font-size: medium;
+            margin-top:15%;
+            margin-left:40%;
+            margin-right: 25%;
+            margin-bottom: 25%;
+            height: 200px;
+            width: 350px;
+            padding:50px;
+            color:white;
+            border:2px solid rgb(105,75,32);
+            border-radius:10px;
+            box-shadow: 10px 14px 3px grey;
+
+        }
+        #login_form input, #reg_form input{
+            margin-top:10px;
+            padding: 7px:
+        }
+        #reg_form label{
+            display: inline-block;
+            width: 90px;
+        }
+        #submit_btn{
+            background-color: rgb(6, 6, 63);
+            color:blueviolet;
+        }
+        #submit_btn:hover{
+            background-color: chocolate;
+            color: cyan;
+        }
+            
+        </style>
