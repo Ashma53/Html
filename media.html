@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Media Query Demo</title>
+        <meta name="viewport" content="width=device-width" intial-scale="1.0">
+        <style>
+            #submit_btn{
+                background-color: red;
+                color: rgb(204, 204, 32);
+            }
+            @media(max-width:1000px){
+                #submit_btn{
+                    background-color: cyan;
+                    color:rgb(117, 95, 7);
+                    width: 100%;
+                    padding:20px;
+                    display: block;                    
+                }
+                #title{
+                    font-size:50px;
+                    font-weight:bold;
+                    color: darkgoldenrod;
+                    display: block;
+                }
+            }
+            
+        </style>
+    </head>
+    <body>
+        <input type="button" name="submit_btn" id="submit" value="click here">
+        <span id="title">
+            Hello this is html
+        </span>
+    </body>
+</html>

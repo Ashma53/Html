@@ -20,28 +20,88 @@
         #slider{
             height: 150px;
             width: 100%;
-            background-color: rgb(94, 32, 32);
+            background-color: rgb(236, 21, 21);
+            display: flex;
+        }
+        #left_pannel{
+            width=60%;
+            height: 100%;
+            background-color: darkorange;
+        }
+        #right_pannel{
+            width: 60%;
+            height: 100%;
+            background-color: rgb(77, 71, 71);
+            display: flex;
+            flex-direction: column;
+            
+        }
+        #top, bottom{
+            height: 50%;
+            width: 100%;
+        }
+        #top{
+            background-color: rgb(141, 111, 100);
+        }
+        #bottom{
+            background-color: cadetblue;
         }
         .container{
-            height: 150px;
+            height: 500px;
             width: 100%;
-            background-color:bisque;
+            background-color:rgb(211, 120, 17);
             display:flex;
             gap:50px;
+            padding: 20px;
+        }
+        .container_title{
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(154, 165, 138);
+            display: flex;
+            font-size: large;
+            font-weight: bold;
+            height: 60px;
+
+        }
+        .container input{
+            width: 60%;
+            display: inline-block;
+        }
+        .container textarea{
+            width: 60%;
+        }
+        .container label{
+            width: 150px;
+            display: inline-block;
+        }
+        .profile_left_pannel, .profile_right_pannel{
+            width: 50%;
+            height: 350px;
+            padding: 50px;
+        }
+        .profile_left_pannel{
+            background-color: rgb(148, 148, 85);
+        }
+        .profile_right_pannel{
+            background-color: rgb(77, 60, 18);
         }
         .product{
-            width: 150px;
-            height: 100px;
+            width: 100px;
+            height: 10px;
             background-color: blue;
             border: 2px solid rgb(105,75,32);
            
 
         }
+        .product img{
+            height: 110px;
+        }
         footer{
-            height: 100%;
+            height: 50%;
             width: 100%;
             background-color: rgb(145, 207, 207);
-            color:white;
+            color:rgb(100, 85, 85);
 
         }
         #login_form, #reg_form{
@@ -78,5 +138,11 @@
             background-color: chocolate;
             color: cyan;
         }
+        img {
+            width: 200px;
+            height: 150px;
+            object-fit: cover;
+        }
+        
             
         </style>
